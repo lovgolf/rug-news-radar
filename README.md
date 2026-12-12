@@ -1,5 +1,6 @@
 # rug-news-radar
 
+[![tests](https://github.com/lovgolf/rug-news-radar/actions/workflows/tests.yml/badge.svg)](https://github.com/lovgolf/rug-news-radar/actions/workflows/tests.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A small tool that reads **public RSS and Atom feeds** from security and crypto news sites and writes a **daily markdown digest** of scam, exploit, rug-pull and phishing headlines.
