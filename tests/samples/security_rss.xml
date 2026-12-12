@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<!-- FAKE sample feed made up for tests. Nothing here is real news. -->
+<rss version="2.0">
+  <channel>
+    <title>Sample Security Weekly (fake)</title>
+    <item>
+      <title>New router malware spreads via fake firmware</title>
+      <link>https://example.com/sample-security/router</link>
+      <description>FAKE: Nothing to do with coins.</description>
+      <pubDate>Sat, 12 Dec 2026 04:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Malware steals crypto wallet seed phrases from browsers</title>
+      <link>https://example.com/sample-security/seed</link>
+      <description>FAKE: Invented browser malware story.</description>
+      <pubDate>Sat, 12 Dec 2026 02:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Data breach at fake retailer exposes emails</title>
+      <link>https://example.com/sample-security/retailer</link>
+      <description>FAKE: Nothing to do with coins.</description>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

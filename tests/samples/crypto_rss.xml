@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FAKE sample feed made up for tests. Nothing here is real news. -->
+<rss version="2.0">
+  <channel>
+    <title>Sample Crypto Daily (fake)</title>
+    <link>https://example.com/sample-crypto-daily</link>
+    <item>
+      <title>Fakeswap pool drained for $2M in exploit</title>
+      <link>https://example.com/sample-crypto-daily/fakeswap-drained</link>
+      <description>FAKE: A made-up protocol lost made-up funds.</description>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fake memecoin founders rug pull investors, sleuths say</title>
+      <link>https://example.com/sample-crypto-daily/fake-rug</link>
+      <description>FAKE: Invented story about an invented token.</description>
+      <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Weekly market recap: nothing to see</title>
+      <link>https://example.com/sample-crypto-daily/recap</link>
+      <description>FAKE: Quiet week.</description>
+      <pubDate>Sat, 12 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Old exploit story from last month</title>
+      <link>https://example.com/sample-crypto-daily/old</link>
+      <description>FAKE: Too old for a 24 hour window.</description>
+      <pubDate>Sun, 01 Nov 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Undated scam warning</title>
+      <link>https://example.com/sample-crypto-daily/undated</link>
+      <description>FAKE: This item has no date.</description>
+    </item>
+    <item>
+      <title>Phishing campaign targets wallets</title>
+      <link>https://example.com/sample-crypto-daily/phishing?utm_source=feed</link>
+      <description>&lt;p&gt;FAKE: Fake emails &amp;amp; fake sites.&lt;/p&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

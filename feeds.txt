@@ -1,0 +1,30 @@
+# Feeds list. One feed per line:   name | url | category
+#
+# category "crypto"   : every item is checked for scam/exploit/rug words.
+# category "security" : general security news. An item must ALSO mention crypto
+#                       (wallet, token, solana, defi...) to be kept.
+#
+# "name" is the source name shown in the digest. If two feeds come from the
+# same publisher, give them the SAME name so they do not count as two sources.
+# Lines starting with # are ignored. Add or remove feeds freely.
+# Only list public feeds that need no login.
+
+The Hacker News | https://feeds.feedburner.com/TheHackersNews | security
+BleepingComputer | https://www.bleepingcomputer.com/feed/ | security
+Krebs on Security | https://krebsonsecurity.com/feed/ | security
+SecurityWeek | https://www.securityweek.com/feed/ | security
+Cointelegraph | https://cointelegraph.com/rss | crypto
+CoinDesk | https://www.coindesk.com/arc/outboundfeeds/rss/ | crypto
+Decrypt | https://decrypt.co/feed | crypto
+The Block | https://www.theblock.co/rss.xml | crypto
+CryptoSlate | https://cryptoslate.com/feed/ | crypto
+BeInCrypto | https://beincrypto.com/feed/ | crypto
+Blockworks | https://blockworks.co/feed | crypto
+Chainalysis blog | https://www.chainalysis.com/feed/ | crypto
+Immunefi (Medium) | https://medium.com/feed/immunefi | crypto
+SlowMist (Medium) | https://slowmist.medium.com/feed | crypto
+
+# Checked on 12 Dec 2026 and NOT working from the author's machine (HTTP 429 or 500).
+# They may work for you. Remove the # to try them.
+# Solana news blog | https://solana.com/news/rss.xml | crypto
+# Rekt News | https://rekt.news/rss.xml | crypto

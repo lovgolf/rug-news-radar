@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FAKE sample feed made up for tests. Nothing here is real news. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sample Chain Wire (fake)</title>
+  <id>urn:example:sample-chain-wire</id>
+  <updated>2026-12-12T07:00:00Z</updated>
+  <entry>
+    <title>Exploit hits Fakeswap, $2M drained</title>
+    <id>urn:example:1</id>
+    <link rel="alternate" href="https://www.example.org/chain-wire/fakeswap"/>
+    <published>2026-12-12T11:45:00+05:30</published>
+    <summary>FAKE: Made-up report of a made-up loss.</summary>
+  </entry>
+  <entry>
+    <title>Phishing site clones popular wallet app</title>
+    <id>urn:example:2</id>
+    <link href="https://www.example.org/chain-wire/clone"/>
+    <updated>2026-12-12T06:30:00Z</updated>
+    <summary type="html">&lt;b&gt;FAKE&lt;/b&gt; story about a fake website.</summary>
+  </entry>
+</feed>
